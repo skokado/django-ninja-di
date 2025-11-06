@@ -3,7 +3,7 @@ from enum import Enum, auto
 from typing import Protocol, Annotated
 
 from anydi import singleton, Module, provider
-from anydi.ext.django import container
+from anydi_django import container
 
 
 # --- Basic example
