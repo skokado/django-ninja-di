@@ -5,7 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13, <3.14"
 dependencies = [
-    "anydi>=0.39.3",
+    "anydi>=0.53.0",
+    "anydi-django[ninja]>=0.2.0",
     "django>=5.2.1",
     "django-ninja>=1.4.1",
 ]
