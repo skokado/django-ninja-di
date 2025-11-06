@@ -37,13 +37,13 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     # plugin
-    "anydi.ext.django",
+    "anydi_django",
     # project apps
     "my_app",
 ]
 
 MIDDLEWARE = [
-    "anydi.ext.django.middleware.request_scoped_middleware",
+    "anydi_django.middleware.request_scoped_middleware",
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
